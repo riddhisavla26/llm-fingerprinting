@@ -1,0 +1,6 @@
+data/
+app/model.joblib
+*.parquet
+oof_logits.npy
+.ipynb_checkpoints/
+__pycache__/
